@@ -1,0 +1,42 @@
+CLAIM vehicle_claims#10455  |  triage rank 1 of 3084 (top 0.03%)
+Calibrated fraud likelihood: 28% vs 6% portfolio base rate (4.7x).
+
+Red flags present:
+- Several prior claims (Repeat claimant / claim ring; evidence: scheme-linked). Next step: Run prior-claims and party-link search (for example ISO ClaimSearch).
+- Insured is at fault (Staged accident (insured arranges own loss); evidence: heuristic). Next step: Look for links between the two drivers.
+
+Largest model drivers: AddressChange_Claim_2 to 3 years, PolicyType_Sedan - All Perils, Fault_Policy Holder.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: not fraud.)
+
+---
+
+CLAIM vehicle_claims#1978  |  triage rank 2 of 3084 (top 0.06%)
+Calibrated fraud likelihood: 28% vs 6% portfolio base rate (4.7x).
+
+Red flags present:
+- Several prior claims (Repeat claimant / claim ring; evidence: scheme-linked). Next step: Run prior-claims and party-link search (for example ISO ClaimSearch).
+- Insured is at fault (Staged accident (insured arranges own loss); evidence: heuristic). Next step: Look for links between the two drivers.
+
+Largest model drivers: PolicyType_Sport - Collision, BasePolicy_Collision, AgeOfVehicle_4 years.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: fraud.)
+
+---
+
+CLAIM vehicle_claims#4284  |  triage rank 3 of 3084 (top 0.10%)
+Calibrated fraud likelihood: 28% vs 6% portfolio base rate (4.7x).
+
+Red flags present:
+- Many supplements or inflated injury share (Claim padding; evidence: scheme-linked). Next step: Compare supplements and invoices with photos and estimates.
+- Insured is at fault (Staged accident (insured arranges own loss); evidence: heuristic). Next step: Look for links between the two drivers.
+
+Largest model drivers: AddressChange_Claim_2 to 3 years, PolicyType_Sedan - All Perils, Fault_Policy Holder.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: not fraud.)

@@ -1,0 +1,42 @@
+CLAIM auto_claims_us#251  |  triage rank 1 of 200 (top 0.50%)
+Calibrated fraud likelihood: 100% vs 25% portfolio base rate (4.0x).
+
+Red flags present:
+- No police report on file (Staged accident; evidence: scheme-linked). Next step: Ask for the police report number or the reason none was filed.
+- Incident late at night (Staged accident / vehicle burn; evidence: heuristic). Next step: Ask what the insured was doing; look for cameras or toll data.
+- Injury claim with no police report (Phantom passengers / false injury; evidence: scheme-linked). Next step: Get medical records and confirm who was in the vehicle.
+
+Largest model drivers: incident_severity_Major Damage, umbrella_limit, insured_relationship_other-relative.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: fraud.)
+
+---
+
+CLAIM auto_claims_us#917  |  triage rank 2 of 200 (top 1.00%)
+Calibrated fraud likelihood: 100% vs 25% portfolio base rate (4.0x).
+
+Red flags present:
+- No police report on file (Staged accident; evidence: scheme-linked). Next step: Ask for the police report number or the reason none was filed.
+- Incident late at night (Staged accident / vehicle burn; evidence: heuristic). Next step: Ask what the insured was doing; look for cameras or toll data.
+- Injury claim with no police report (Phantom passengers / false injury; evidence: scheme-linked). Next step: Get medical records and confirm who was in the vehicle.
+
+Largest model drivers: incident_severity_Major Damage, insured_hobbies_chess, authorities_contacted_Other.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: not fraud.)
+
+---
+
+CLAIM auto_claims_us#715  |  triage rank 3 of 200 (top 1.50%)
+Calibrated fraud likelihood: 95% vs 25% portfolio base rate (3.8x).
+
+No taxonomy red flags fired. The score comes from model patterns only.
+
+Largest model drivers: incident_severity_Major Damage, umbrella_limit, insured_relationship_other-relative.
+
+Why it is in the queue: the review budget is the top 10% of claims.
+This is a triage signal, not a finding of fraud. An adjuster decides.
+(Held-out label for this claim: fraud.)
