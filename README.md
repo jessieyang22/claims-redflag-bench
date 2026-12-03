@@ -1,6 +1,6 @@
 # claims-redflag-bench
 
-An open, reproducible benchmark and baseline for claim fraud triage, built on free public data. It is an independent side project. It is not affiliated with Hesper AI and I have not contacted them.
+An open, reproducible benchmark and baseline for claim fraud triage, built on free public data. It is an independent side project. It is not affiliated with Hesper AI.
 
 ## What Hesper AI does
 
